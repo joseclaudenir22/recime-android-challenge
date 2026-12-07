@@ -2,7 +2,7 @@
 
 A native Android app (Kotlin + Jetpack Compose) to browse and search cooking recipes. Data comes from a local JSON file served through a mocked HTTP layer, so the app is built as if it talked to a real API.
 
-<p align="center"><img src="docs/screenshots/demo.gif" width="280" alt="Demo: Home, search for chicken, include bacon, open the recipe, swipe back"></p>
+<p align="center"><img src="docs/screenshots/demo.gif" width="280" alt="Demo: Home, search for mushroom, include beef, open Beef Bourguignon, swipe back"></p>
 
 ## Highlights
 
