@@ -1,0 +1,27 @@
+# Only overrides on top of detekt's default config (buildUponDefaultConfig = true).
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated:
+      - Composable
+
+complexity:
+  LongParameterList:
+    ignoreDefaultParameters: true
+    ignoreAnnotated:
+      - Composable
+  TooManyFunctions:
+    ignoreAnnotatedFunctions:
+      - Preview
+
+style:
+  UnusedPrivateMember:
+    ignoreAnnotated:
+      - Preview
+  MagicNumber:
+    ignoreEnums: true
+    excludes:
+      - '**/test/**'
+      - '**/androidTest/**'
+      - '**/designsystem/**'
+      - '**/ui/theme/**'

@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Recipes</string>
+
+    <string name="recipe_card_vegetarian">Vegetarian</string>
+    <string name="recipe_card_rating">%1$.1f</string>
+    <string name="recipe_card_rating_description">Rated %1$.1f out of 5</string>
+    <plurals name="recipe_card_servings">
+        <item quantity="one">%1$d serving</item>
+        <item quantity="other">%1$d servings</item>
+    </plurals>
+
+    <string name="home_title">What\'s cooking today?</string>
+    <string name="recipes_loading_description">Loading recipes</string>
+    <string name="home_empty_title">No recipes yet</string>
+    <string name="home_empty_message">New recipes will show up here as soon as they are available.</string>
+
+    <string name="search_field_placeholder">Search recipes</string>
+    <string name="search_back_description">Back</string>
+    <string name="search_clear_description">Clear search</string>
+    <string name="search_filter_vegetarian_title">Vegetarian</string>
+    <string name="search_explore_title">Explore recipes by</string>
+    <string name="filter_ingredients_title">Ingredients</string>
+    <string name="filter_ingredients_description">Pick what you have and what to skip</string>
+    <string name="filter_ingredients_chip_count">Ingredients · %1$d</string>
+    <string name="ingredient_include">Include</string>
+    <string name="ingredient_exclude">Exclude</string>
+    <string name="ingredient_include_description">Include %1$s</string>
+    <string name="ingredient_exclude_description">Exclude %1$s</string>
+    <string name="filter_vegetarian_description">Meat-free recipes</string>
+    <string name="filter_servings_title">Servings</string>
+    <string name="filter_servings_description">Cooking for a crowd?</string>
+    <string name="filter_servings_any">Any</string>
+    <string name="filter_servings_min">%1$d+ servings</string>
+    <string name="ingredients_load_error">We couldn\'t load ingredients.</string>
+    <string name="ingredients_clear">Clear</string>
+    <string name="ingredients_apply">Show results</string>
+    <string name="search_empty_title">No recipes found</string>
+    <string name="search_empty_message">Try a different word or remove some filters.</string>
+    <string name="search_empty_clear_filters">Clear filters</string>
+
+    <string name="detail_back_description">Back</string>
+    <string name="detail_loading_description">Loading recipe</string>
+    <string name="detail_rating">★ %1$.1f</string>
+    <string name="detail_by_author">by %1$s</string>
+    <plurals name="detail_saves">
+        <item quantity="one">%1$,d save</item>
+        <item quantity="other">%1$,d saves</item>
+    </plurals>
+    <plurals name="detail_stat_servings">
+        <item quantity="one">serving</item>
+        <item quantity="other">servings</item>
+    </plurals>
+    <plurals name="detail_stat_ingredients">
+        <item quantity="one">ingredient</item>
+        <item quantity="other">ingredients</item>
+    </plurals>
+    <plurals name="detail_stat_steps">
+        <item quantity="one">step</item>
+        <item quantity="other">steps</item>
+    </plurals>
+    <string name="detail_ingredients_title">Ingredients</string>
+    <string name="detail_instructions_title">Instructions</string>
+    <string name="detail_not_found_title">Recipe not found</string>
+    <string name="detail_not_found_message">This recipe may have been removed. Go back and pick another one.</string>
+    <string name="diet_vegetarian">Vegetarian</string>
+    <string name="diet_vegan">Vegan</string>
+    <string name="diet_gluten_free">Gluten free</string>
+    <string name="diet_dairy_free">Dairy free</string>
+
+    <string name="error_retry">Try again</string>
+    <string name="error_no_internet_title">No connection</string>
+    <string name="error_no_internet_message">We couldn\'t load recipes. Check your internet connection and try again.</string>
+    <string name="error_server_title">Something went wrong</string>
+    <string name="error_server_message">Our kitchen is having trouble right now. Please try again in a moment.</string>
+    <string name="error_not_found_title">Recipes unavailable</string>
+    <string name="error_not_found_message">We couldn\'t find any recipes to show. Please come back later.</string>
+    <string name="error_unreadable_title">Something\'s off on our side</string>
+    <string name="error_unreadable_message">We received recipes we couldn\'t read. Trying again won\'t help, so please come back later.</string>
+    <string name="error_unknown_title">Something went wrong</string>
+    <string name="error_unknown_message">We couldn\'t load recipes. Please try again.</string>
+</resources>
